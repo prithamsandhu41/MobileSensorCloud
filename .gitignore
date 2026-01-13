@@ -1,0 +1,33 @@
+# ===== Java / Gradle =====
+.gradle/
+build/
+target/
+out/
+
+# ===== Android =====
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+gen/
+
+# ===== IDEs =====
+.idea/
+.vscode/
+*.iml
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+.DS_Store
+
+# ===== Node (if frontend exists) =====
+node_modules/
+dist/
+build/
+
+# ===== Env =====
+.env
+.env.*
